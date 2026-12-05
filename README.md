@@ -3,6 +3,7 @@
 
 > 纯外部只读工具（ReadProcessMemory + GDI 覆盖层）。不写内存、不动鼠标、不注入。
 > 定位：练枪辅助（信息显示），不是作弊。
+> 提示：本项目引用了**[a2x's Project]:[Cs2-dumper](https://github.com/a2x/cs2-dumper)**
 
 ## 一、启动
 
