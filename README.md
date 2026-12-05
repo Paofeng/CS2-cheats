@@ -2,8 +2,10 @@
 # CS2 练枪辅助 —— 使用说明书
 
 > 纯外部只读工具（ReadProcessMemory + GDI 覆盖层）。不写内存、不动鼠标、不注入。
-> 定位：练枪辅助（信息显示），不是作弊。
-> 提示：本项目引用了**[a2x's Project]:[Cs2-dumper](https://github.com/a2x/cs2-dumper)**
+
+**提示：本项目引用了:**
+[a2x's Project]:[Cs2-dumper](https://github.com/a2x/cs2-dumper)
+~~(**（啊二叉（a2x）developer power!!!!）（！？强强？！）**)~~
 
 ## 一、启动
 
