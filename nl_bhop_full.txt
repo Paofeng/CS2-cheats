@@ -1,0 +1,773 @@
+  00000001801F5A84: 44 0F 29 A4 24 A0  movaps      xmmword ptr [rsp+00000000000000A0h],xmm12
+  00000001801F5A8D: 48 8D 4C 24 38     lea         rcx,[rsp+38h]
+  00000001801F5A92: 48 8B D7           mov         rdx,rdi
+  00000001801F5A95: 44 0F 29 B4 24 80  movaps      xmmword ptr [rsp+0000000000000080h],xmm14
+  00000001801F5A9E: E8 BD DB FF FF     call        00000001801F3660
+  00000001801F5AA3: F3 0F 10 44 24 48  movss       xmm0,dword ptr [rsp+48h]
+  00000001801F5AA9: 0F 2F C7           comiss      xmm0,xmm7
+  00000001801F5AAC: F3 0F 10 74 24 44  movss       xmm6,dword ptr [rsp+44h]
+  00000001801F5AB2: 76 28              jbe         00000001801F5ADC
+  00000001801F5AB4: F3 41 0F 5E C0     divss       xmm0,xmm8
+  00000001801F5AB9: 0F 28 CE           movaps      xmm1,xmm6
+  00000001801F5ABC: 41 0F 28 F5        movaps      xmm6,xmm13
+  00000001801F5AC0: F3 0F 5C F0        subss       xmm6,xmm0
+  00000001801F5AC4: 41 0F 2F F5        comiss      xmm6,xmm13
+  00000001801F5AC8: 76 06              jbe         00000001801F5AD0
+  00000001801F5ACA: 41 0F 28 F5        movaps      xmm6,xmm13
+  00000001801F5ACE: EB 04              jmp         00000001801F5AD4
+  00000001801F5AD0: F3 0F 5F F7        maxss       xmm6,xmm7
+  00000001801F5AD4: F3 0F 59 F6        mulss       xmm6,xmm6
+  00000001801F5AD8: F3 0F 59 F1        mulss       xmm6,xmm1
+  00000001801F5ADC: 44 38 74 24 4C     cmp         byte ptr [rsp+4Ch],r14b
+  00000001801F5AE1: 74 1B              je          00000001801F5AFE
+  00000001801F5AE3: F3 0F 10 44 24 50  movss       xmm0,dword ptr [rsp+50h]
+  00000001801F5AE9: 0F 28 C8           movaps      xmm1,xmm0
+  00000001801F5AEC: F3 41 0F 59 C9     mulss       xmm1,xmm9
+  00000001801F5AF1: F3 41 0F 58 CD     addss       xmm1,xmm13
+  00000001801F5AF6: F3 0F 5C C8        subss       xmm1,xmm0
+  00000001801F5AFA: F3 0F 59 F1        mulss       xmm6,xmm1
+  00000001801F5AFE: F3 0F 10 4B 0C     movss       xmm1,dword ptr [rbx+0Ch]
+  00000001801F5B03: F3 0F 10 53 10     movss       xmm2,dword ptr [rbx+10h]
+  00000001801F5B08: 0F 28 C1           movaps      xmm0,xmm1
+  00000001801F5B0B: F3 0F 59 C1        mulss       xmm0,xmm1
+  00000001801F5B0F: 0F 28 CA           movaps      xmm1,xmm2
+  00000001801F5B12: F3 0F 59 CA        mulss       xmm1,xmm2
+  00000001801F5B16: F3 0F 58 C8        addss       xmm1,xmm0
+  00000001801F5B1A: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F5B1D: 0F 2E C1           ucomiss     xmm0,xmm1
+  00000001801F5B20: 77 09              ja          00000001801F5B2B
+  00000001801F5B22: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F5B25: F3 0F 51 C1        sqrtss      xmm0,xmm1
+  00000001801F5B29: EB 08              jmp         00000001801F5B33
+  00000001801F5B2B: 0F 28 C1           movaps      xmm0,xmm1
+  00000001801F5B2E: E8 DD 53 32 00     call        000000018051AF10
+  00000001801F5B33: F3 0F 10 4C 24 58  movss       xmm1,dword ptr [rsp+58h]
+  00000001801F5B39: 45 0F 28 CD        movaps      xmm9,xmm13
+  00000001801F5B3D: F3 44 0F 5D C8     minss       xmm9,xmm0
+  00000001801F5B42: F3 0F 59 C9        mulss       xmm1,xmm1
+  00000001801F5B46: F3 0F 10 44 24 54  movss       xmm0,dword ptr [rsp+54h]
+  00000001801F5B4C: F3 0F 59 C0        mulss       xmm0,xmm0
+  00000001801F5B50: F3 44 0F 59 CE     mulss       xmm9,xmm6
+  00000001801F5B55: F3 0F 58 C8        addss       xmm1,xmm0
+  00000001801F5B59: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F5B5C: 0F 2E C1           ucomiss     xmm0,xmm1
+  00000001801F5B5F: 77 09              ja          00000001801F5B6A
+  00000001801F5B61: 0F 57 F6           xorps       xmm6,xmm6
+  00000001801F5B64: F3 0F 51 F1        sqrtss      xmm6,xmm1
+  00000001801F5B68: EB 0B              jmp         00000001801F5B75
+  00000001801F5B6A: 0F 28 C1           movaps      xmm0,xmm1
+  00000001801F5B6D: E8 9E 53 32 00     call        000000018051AF10
+  00000001801F5B72: 0F 28 F0           movaps      xmm6,xmm0
+  00000001801F5B75: F3 0F 10 54 24 64  movss       xmm2,dword ptr [rsp+64h]
+  00000001801F5B7B: F3 45 0F 5F D1     maxss       xmm10,xmm9
+  00000001801F5B80: F3 44 0F 10 74 24  movss       xmm14,dword ptr [rsp+60h]
+  00000001801F5B87: F3 0F 5F D6        maxss       xmm2,xmm6
+  00000001801F5B8B: F3 44 0F 10 05 74  movss       xmm8,dword ptr [00000001808ACD08h]
+  00000001801F5B94: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F5B97: F3 44 0F 10 25 20  movss       xmm12,dword ptr [00000001808AC0C0h]
+  00000001801F5BA0: B9 01 00 00 00     mov         ecx,1
+  00000001801F5BA5: F3 0F 11 4D 40     movss       dword ptr [rbp+40h],xmm1
+  00000001801F5BAA: F3 44 0F 59 54 24  mulss       xmm10,dword ptr [rsp+68h]
+  00000001801F5BB1: F3 0F 11 55 48     movss       dword ptr [rbp+48h],xmm2
+  00000001801F5BB6: F3 44 0F 59 54 24  mulss       xmm10,dword ptr [rsp+3Ch]
+  00000001801F5BBD: 0F 1F 00           nop         dword ptr [rax]
+  00000001801F5BC0: 44 0F 2F E6        comiss      xmm12,xmm6
+  00000001801F5BC4: 66 0F 6E E9        movd        xmm5,ecx
+  00000001801F5BC8: 0F 5B ED           cvtdq2ps    xmm5,xmm5
+  00000001801F5BCB: F3 41 0F 59 EB     mulss       xmm5,xmm11
+  00000001801F5BD0: 0F 28 E5           movaps      xmm4,xmm5
+  00000001801F5BD3: F3 41 0F 59 E3     mulss       xmm4,xmm11
+  00000001801F5BD8: 77 24              ja          00000001801F5BFE
+  00000001801F5BDA: 0F 57 DB           xorps       xmm3,xmm3
+  00000001801F5BDD: 0F 28 CC           movaps      xmm1,xmm4
+  00000001801F5BE0: F3 0F 59 CA        mulss       xmm1,xmm2
+  00000001801F5BE4: 0F 28 C6           movaps      xmm0,xmm6
+  00000001801F5BE7: F3 41 0F 59 CE     mulss       xmm1,xmm14
+  00000001801F5BEC: F3 0F 5C C1        subss       xmm0,xmm1
+  00000001801F5BF0: F3 0F 5F D8        maxss       xmm3,xmm0
+  00000001801F5BF4: F3 0F 5E DE        divss       xmm3,xmm6
+  00000001801F5BF8: F3 0F 59 DE        mulss       xmm3,xmm6
+  00000001801F5BFC: EB 03              jmp         00000001801F5C01
+  00000001801F5BFE: 0F 28 DE           movaps      xmm3,xmm6
+  00000001801F5C01: 41 0F 28 D1        movaps      xmm2,xmm9
+  00000001801F5C05: F3 0F 5C D3        subss       xmm2,xmm3
+  00000001801F5C09: 0F 2F FA           comiss      xmm7,xmm2
+  00000001801F5C0C: 73 15              jae         00000001801F5C23
+  00000001801F5C0E: 44 0F 2F D7        comiss      xmm10,xmm7
+  00000001801F5C12: 76 0F              jbe         00000001801F5C23
+  00000001801F5C14: F3 41 0F 59 E2     mulss       xmm4,xmm10
+  00000001801F5C19: F3 0F 5D D4        minss       xmm2,xmm4
+  00000001801F5C1D: F3 0F 58 D3        addss       xmm2,xmm3
+  00000001801F5C21: EB 03              jmp         00000001801F5C26
+  00000001801F5C23: 0F 28 D3           movaps      xmm2,xmm3
+  00000001801F5C26: 44 0F 2F E2        comiss      xmm12,xmm2
+  00000001801F5C2A: 41 0F 28 DD        movaps      xmm3,xmm13
+  00000001801F5C2E: F3 0F 5C DD        subss       xmm3,xmm5
+  00000001801F5C32: F3 41 0F 59 DB     mulss       xmm3,xmm11
+  00000001801F5C37: 77 29              ja          00000001801F5C62
+  00000001801F5C39: F3 0F 10 4C 24 64  movss       xmm1,dword ptr [rsp+64h]
+  00000001801F5C3F: 0F 28 C2           movaps      xmm0,xmm2
+  00000001801F5C42: F3 0F 5F CA        maxss       xmm1,xmm2
+  00000001801F5C46: F3 0F 59 CB        mulss       xmm1,xmm3
+  00000001801F5C4A: F3 41 0F 59 CE     mulss       xmm1,xmm14
+  00000001801F5C4F: F3 0F 5C C1        subss       xmm0,xmm1
+  00000001801F5C53: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F5C56: F3 0F 5F C8        maxss       xmm1,xmm0
+  00000001801F5C5A: F3 0F 5E CA        divss       xmm1,xmm2
+  00000001801F5C5E: F3 0F 59 D1        mulss       xmm2,xmm1
+  00000001801F5C62: 0F 28 C2           movaps      xmm0,xmm2
+  00000001801F5C65: 0F 28 E2           movaps      xmm4,xmm2
+  00000001801F5C68: F3 41 0F 58 C1     addss       xmm0,xmm9
+  00000001801F5C6D: 0F 2F F8           comiss      xmm7,xmm0
+  00000001801F5C70: 73 15              jae         00000001801F5C87
+  00000001801F5C72: 44 0F 2F D7        comiss      xmm10,xmm7
+  00000001801F5C76: 76 0F              jbe         00000001801F5C87
+  00000001801F5C78: F3 41 0F 59 DA     mulss       xmm3,xmm10
+  00000001801F5C7D: F3 0F 5D C3        minss       xmm0,xmm3
+  00000001801F5C81: F3 0F 5C D0        subss       xmm2,xmm0
+  00000001801F5C85: EB 03              jmp         00000001801F5C8A
+  00000001801F5C87: 0F 28 D4           movaps      xmm2,xmm4
+  00000001801F5C8A: F3 41 0F 5C D7     subss       xmm2,xmm15
+  00000001801F5C8F: 0F 54 15 FA 81 6B  andps       xmm2,xmmword ptr [00000001808ADE90h]
+  00000001801F5C96: 44 0F 2F C2        comiss      xmm8,xmm2
+  00000001801F5C9A: 76 09              jbe         00000001801F5CA5
+  00000001801F5C9C: F3 0F 11 6D 40     movss       dword ptr [rbp+40h],xmm5
+  00000001801F5CA1: 44 0F 28 C2        movaps      xmm8,xmm2
+  00000001801F5CA5: 44 0F 2F E6        comiss      xmm12,xmm6
+  00000001801F5CA9: 8D 41 01           lea         eax,[rcx+1]
+  00000001801F5CAC: 66 0F 6E E8        movd        xmm5,eax
+  00000001801F5CB0: 0F 5B ED           cvtdq2ps    xmm5,xmm5
+  00000001801F5CB3: F3 41 0F 59 EB     mulss       xmm5,xmm11
+  00000001801F5CB8: 0F 28 E5           movaps      xmm4,xmm5
+  00000001801F5CBB: F3 41 0F 59 E3     mulss       xmm4,xmm11
+  00000001801F5CC0: 77 25              ja          00000001801F5CE7
+  00000001801F5CC2: 0F 57 DB           xorps       xmm3,xmm3
+  00000001801F5CC5: 0F 28 CC           movaps      xmm1,xmm4
+  00000001801F5CC8: F3 0F 59 4D 48     mulss       xmm1,dword ptr [rbp+48h]
+  00000001801F5CCD: 0F 28 C6           movaps      xmm0,xmm6
+  00000001801F5CD0: F3 41 0F 59 CE     mulss       xmm1,xmm14
+  00000001801F5CD5: F3 0F 5C C1        subss       xmm0,xmm1
+  00000001801F5CD9: F3 0F 5F D8        maxss       xmm3,xmm0
+  00000001801F5CDD: F3 0F 5E DE        divss       xmm3,xmm6
+  00000001801F5CE1: F3 0F 59 DE        mulss       xmm3,xmm6
+  00000001801F5CE5: EB 03              jmp         00000001801F5CEA
+  00000001801F5CE7: 0F 28 DE           movaps      xmm3,xmm6
+  00000001801F5CEA: 41 0F 28 D1        movaps      xmm2,xmm9
+  00000001801F5CEE: F3 0F 5C D3        subss       xmm2,xmm3
+  00000001801F5CF2: 0F 2F FA           comiss      xmm7,xmm2
+  00000001801F5CF5: 73 15              jae         00000001801F5D0C
+  00000001801F5CF7: 44 0F 2F D7        comiss      xmm10,xmm7
+  00000001801F5CFB: 76 0F              jbe         00000001801F5D0C
+  00000001801F5CFD: F3 41 0F 59 E2     mulss       xmm4,xmm10
+  00000001801F5D02: F3 0F 5D D4        minss       xmm2,xmm4
+  00000001801F5D06: F3 0F 58 D3        addss       xmm2,xmm3
+  00000001801F5D0A: EB 03              jmp         00000001801F5D0F
+  00000001801F5D0C: 0F 28 D3           movaps      xmm2,xmm3
+  00000001801F5D0F: 44 0F 2F E2        comiss      xmm12,xmm2
+  00000001801F5D13: 41 0F 28 DD        movaps      xmm3,xmm13
+  00000001801F5D17: F3 0F 5C DD        subss       xmm3,xmm5
+  00000001801F5D1B: F3 41 0F 59 DB     mulss       xmm3,xmm11
+  00000001801F5D20: 77 29              ja          00000001801F5D4B
+  00000001801F5D22: F3 0F 10 4C 24 64  movss       xmm1,dword ptr [rsp+64h]
+  00000001801F5D28: 0F 28 C2           movaps      xmm0,xmm2
+  00000001801F5D2B: F3 0F 5F CA        maxss       xmm1,xmm2
+  00000001801F5D2F: F3 0F 59 CB        mulss       xmm1,xmm3
+  00000001801F5D33: F3 41 0F 59 CE     mulss       xmm1,xmm14
+  00000001801F5D38: F3 0F 5C C1        subss       xmm0,xmm1
+  00000001801F5D3C: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F5D3F: F3 0F 5F C8        maxss       xmm1,xmm0
+  00000001801F5D43: F3 0F 5E CA        divss       xmm1,xmm2
+  00000001801F5D47: F3 0F 59 D1        mulss       xmm2,xmm1
+  00000001801F5D4B: 0F 28 C2           movaps      xmm0,xmm2
+  00000001801F5D4E: 0F 28 E2           movaps      xmm4,xmm2
+  00000001801F5D51: F3 41 0F 58 C1     addss       xmm0,xmm9
+  00000001801F5D56: 0F 2F F8           comiss      xmm7,xmm0
+  00000001801F5D59: 73 15              jae         00000001801F5D70
+  00000001801F5D5B: 44 0F 2F D7        comiss      xmm10,xmm7
+  00000001801F5D5F: 76 0F              jbe         00000001801F5D70
+  00000001801F5D61: F3 41 0F 59 DA     mulss       xmm3,xmm10
+  00000001801F5D66: F3 0F 5D C3        minss       xmm0,xmm3
+  00000001801F5D6A: F3 0F 5C D0        subss       xmm2,xmm0
+  00000001801F5D6E: EB 03              jmp         00000001801F5D73
+  00000001801F5D70: 0F 28 D4           movaps      xmm2,xmm4
+  00000001801F5D73: F3 41 0F 5C D7     subss       xmm2,xmm15
+  00000001801F5D78: 0F 54 15 11 81 6B  andps       xmm2,xmmword ptr [00000001808ADE90h]
+  00000001801F5D7F: 44 0F 2F C2        comiss      xmm8,xmm2
+  00000001801F5D83: 76 09              jbe         00000001801F5D8E
+  00000001801F5D85: F3 0F 11 6D 40     movss       dword ptr [rbp+40h],xmm5
+  00000001801F5D8A: 44 0F 28 C2        movaps      xmm8,xmm2
+  00000001801F5D8E: 44 0F 2F E6        comiss      xmm12,xmm6
+  00000001801F5D92: 8D 41 02           lea         eax,[rcx+2]
+  00000001801F5D95: 66 0F 6E E8        movd        xmm5,eax
+  00000001801F5D99: 0F 5B ED           cvtdq2ps    xmm5,xmm5
+  00000001801F5D9C: F3 41 0F 59 EB     mulss       xmm5,xmm11
+  00000001801F5DA1: 0F 28 E5           movaps      xmm4,xmm5
+  00000001801F5DA4: F3 41 0F 59 E3     mulss       xmm4,xmm11
+  00000001801F5DA9: 77 25              ja          00000001801F5DD0
+  00000001801F5DAB: 0F 57 DB           xorps       xmm3,xmm3
+  00000001801F5DAE: 0F 28 CC           movaps      xmm1,xmm4
+  00000001801F5DB1: F3 0F 59 4D 48     mulss       xmm1,dword ptr [rbp+48h]
+  00000001801F5DB6: 0F 28 C6           movaps      xmm0,xmm6
+  00000001801F5DB9: F3 41 0F 59 CE     mulss       xmm1,xmm14
+  00000001801F5DBE: F3 0F 5C C1        subss       xmm0,xmm1
+  00000001801F5DC2: F3 0F 5F D8        maxss       xmm3,xmm0
+  00000001801F5DC6: F3 0F 5E DE        divss       xmm3,xmm6
+  00000001801F5DCA: F3 0F 59 DE        mulss       xmm3,xmm6
+  00000001801F5DCE: EB 03              jmp         00000001801F5DD3
+  00000001801F5DD0: 0F 28 DE           movaps      xmm3,xmm6
+  00000001801F5DD3: 41 0F 28 D1        movaps      xmm2,xmm9
+  00000001801F5DD7: F3 0F 5C D3        subss       xmm2,xmm3
+  00000001801F5DDB: 0F 2F FA           comiss      xmm7,xmm2
+  00000001801F5DDE: 73 15              jae         00000001801F5DF5
+  00000001801F5DE0: 44 0F 2F D7        comiss      xmm10,xmm7
+  00000001801F5DE4: 76 0F              jbe         00000001801F5DF5
+  00000001801F5DE6: F3 41 0F 59 E2     mulss       xmm4,xmm10
+  00000001801F5DEB: F3 0F 5D D4        minss       xmm2,xmm4
+  00000001801F5DEF: F3 0F 58 D3        addss       xmm2,xmm3
+  00000001801F5DF3: EB 03              jmp         00000001801F5DF8
+  00000001801F5DF5: 0F 28 D3           movaps      xmm2,xmm3
+  00000001801F5DF8: 44 0F 2F E2        comiss      xmm12,xmm2
+  00000001801F5DFC: 41 0F 28 DD        movaps      xmm3,xmm13
+  00000001801F5E00: F3 0F 5C DD        subss       xmm3,xmm5
+  00000001801F5E04: F3 41 0F 59 DB     mulss       xmm3,xmm11
+  00000001801F5E09: 77 29              ja          00000001801F5E34
+  00000001801F5E0B: F3 0F 10 4C 24 64  movss       xmm1,dword ptr [rsp+64h]
+  00000001801F5E11: 0F 28 C2           movaps      xmm0,xmm2
+  00000001801F5E14: F3 0F 5F CA        maxss       xmm1,xmm2
+  00000001801F5E18: F3 0F 59 CB        mulss       xmm1,xmm3
+  00000001801F5E1C: F3 41 0F 59 CE     mulss       xmm1,xmm14
+  00000001801F5E21: F3 0F 5C C1        subss       xmm0,xmm1
+  00000001801F5E25: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F5E28: F3 0F 5F C8        maxss       xmm1,xmm0
+  00000001801F5E2C: F3 0F 5E CA        divss       xmm1,xmm2
+  00000001801F5E30: F3 0F 59 D1        mulss       xmm2,xmm1
+  00000001801F5E34: 0F 28 C2           movaps      xmm0,xmm2
+  00000001801F5E37: 0F 28 E2           movaps      xmm4,xmm2
+  00000001801F5E3A: F3 41 0F 58 C1     addss       xmm0,xmm9
+  00000001801F5E3F: 0F 2F F8           comiss      xmm7,xmm0
+  00000001801F5E42: 73 15              jae         00000001801F5E59
+  00000001801F5E44: 44 0F 2F D7        comiss      xmm10,xmm7
+  00000001801F5E48: 76 0F              jbe         00000001801F5E59
+  00000001801F5E4A: F3 41 0F 59 DA     mulss       xmm3,xmm10
+  00000001801F5E4F: F3 0F 5D C3        minss       xmm0,xmm3
+  00000001801F5E53: F3 0F 5C D0        subss       xmm2,xmm0
+  00000001801F5E57: EB 03              jmp         00000001801F5E5C
+  00000001801F5E59: 0F 28 D4           movaps      xmm2,xmm4
+  00000001801F5E5C: F3 41 0F 5C D7     subss       xmm2,xmm15
+  00000001801F5E61: 0F 54 15 28 80 6B  andps       xmm2,xmmword ptr [00000001808ADE90h]
+  00000001801F5E68: 44 0F 2F C2        comiss      xmm8,xmm2
+  00000001801F5E6C: 76 09              jbe         00000001801F5E77
+  00000001801F5E6E: F3 0F 11 6D 40     movss       dword ptr [rbp+40h],xmm5
+  00000001801F5E73: 44 0F 28 C2        movaps      xmm8,xmm2
+  00000001801F5E77: F3 0F 10 55 48     movss       xmm2,dword ptr [rbp+48h]
+  00000001801F5E7C: 83 C1 03           add         ecx,3
+  00000001801F5E7F: 83 F9 40           cmp         ecx,40h
+  00000001801F5E82: 0F 8C 38 FD FF FF  jl          00000001801F5BC0
+  00000001801F5E88: 45 0F 2F E8        comiss      xmm13,xmm8
+  00000001801F5E8C: 44 0F 28 B4 24 80  movaps      xmm14,xmmword ptr [rsp+0000000000000080h]
+  00000001801F5E95: 44 0F 28 A4 24 A0  movaps      xmm12,xmmword ptr [rsp+00000000000000A0h]
+  00000001801F5E9E: 76 55              jbe         00000001801F5EF5
+  00000001801F5EA0: F3 0F 10 43 14     movss       xmm0,dword ptr [rbx+14h]
+  00000001801F5EA5: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F5EA8: F3 0F 10 5B 10     movss       xmm3,dword ptr [rbx+10h]
+  00000001801F5EAD: 48 8B CB           mov         rcx,rbx
+  00000001801F5EB0: F3 0F 10 53 0C     movss       xmm2,dword ptr [rbx+0Ch]
+  00000001801F5EB5: F3 0F 11 44 24 20  movss       dword ptr [rsp+20h],xmm0
+  00000001801F5EBB: E8 E0 D4 FF FF     call        00000001801F33A0
+  00000001801F5EC0: F3 0F 10 05 F8 7F  movss       xmm0,dword ptr [00000001808ADEC0h]
+  00000001801F5EC8: 48 8B CB           mov         rcx,rbx
+  00000001801F5ECB: F3 0F 10 63 14     movss       xmm4,dword ptr [rbx+14h]
+  00000001801F5ED0: F3 0F 10 5B 10     movss       xmm3,dword ptr [rbx+10h]
+  00000001801F5ED5: 0F 57 E0           xorps       xmm4,xmm0
+  00000001801F5ED8: F3 0F 10 53 0C     movss       xmm2,dword ptr [rbx+0Ch]
+  00000001801F5EDD: 0F 57 D8           xorps       xmm3,xmm0
+  00000001801F5EE0: F3 0F 10 4D 40     movss       xmm1,dword ptr [rbp+40h]
+  00000001801F5EE5: 0F 57 D0           xorps       xmm2,xmm0
+  00000001801F5EE8: F3 0F 11 64 24 20  movss       dword ptr [rsp+20h],xmm4
+  00000001801F5EEE: E8 AD D4 FF FF     call        00000001801F33A0
+  00000001801F5EF3: EB 2F              jmp         00000001801F5F24
+  00000001801F5EF5: 44 89 73 18        mov         dword ptr [rbx+18h],r14d
+  00000001801F5EF9: F3 0F 10 4F 0C     movss       xmm1,dword ptr [rdi+0Ch]
+  00000001801F5EFE: F3 0F 10 47 10     movss       xmm0,dword ptr [rdi+10h]
+  00000001801F5F03: E8 F8 0B 32 00     call        0000000180516B00
+  00000001801F5F08: F3 0F 59 05 88 6B  mulss       xmm0,dword ptr [00000001808ACA98h]
+  00000001801F5F10: 44 89 73 10        mov         dword ptr [rbx+10h],r14d
+  00000001801F5F14: C7 43 0C 00 00 80  mov         dword ptr [rbx+0Ch],0BF800000h
+  00000001801F5F1B: 44 89 73 20        mov         dword ptr [rbx+20h],r14d
+  00000001801F5F1F: F3 0F 11 43 1C     movss       dword ptr [rbx+1Ch],xmm0
+  00000001801F5F24: 48 8B B4 24 30 01  mov         rsi,qword ptr [rsp+0000000000000130h]
+  00000001801F5F2C: 44 0F 28 9C 24 B0  movaps      xmm11,xmmword ptr [rsp+00000000000000B0h]
+  00000001801F5F35: 44 0F 28 94 24 C0  movaps      xmm10,xmmword ptr [rsp+00000000000000C0h]
+  00000001801F5F3E: 44 0F 28 8C 24 D0  movaps      xmm9,xmmword ptr [rsp+00000000000000D0h]
+  00000001801F5F47: 44 0F 28 84 24 E0  movaps      xmm8,xmmword ptr [rsp+00000000000000E0h]
+  00000001801F5F50: 0F 28 BC 24 F0 00  movaps      xmm7,xmmword ptr [rsp+00000000000000F0h]
+  00000001801F5F58: 0F 28 B4 24 00 01  movaps      xmm6,xmmword ptr [rsp+0000000000000100h]
+  00000001801F5F60: 4C 8B B4 24 38 01  mov         r14,qword ptr [rsp+0000000000000138h]
+  00000001801F5F68: 44 0F 28 AC 24 90  movaps      xmm13,xmmword ptr [rsp+0000000000000090h]
+  00000001801F5F71: 44 0F 28 7C 24 70  movaps      xmm15,xmmword ptr [rsp+70h]
+  00000001801F5F77: 48 81 C4 10 01 00  add         rsp,110h
+  00000001801F5F7E: 5F                 pop         rdi
+  00000001801F5F7F: 5B                 pop         rbx
+  00000001801F5F80: 5D                 pop         rbp
+  00000001801F5F81: C3                 ret
+  00000001801F5F82: CC                 int         3
+  00000001801F5F83: CC                 int         3
+  00000001801F5F84: CC                 int         3
+  00000001801F5F85: CC                 int         3
+  00000001801F5F86: CC                 int         3
+  00000001801F5F87: CC                 int         3
+  00000001801F5F88: CC                 int         3
+  00000001801F5F89: CC                 int         3
+  00000001801F5F8A: CC                 int         3
+  00000001801F5F8B: CC                 int         3
+  00000001801F5F8C: CC                 int         3
+  00000001801F5F8D: CC                 int         3
+  00000001801F5F8E: CC                 int         3
+  00000001801F5F8F: CC                 int         3
+  00000001801F5F90: 48 89 54 24 10     mov         qword ptr [rsp+10h],rdx
+  00000001801F5F95: 56                 push        rsi
+  00000001801F5F96: 48 81 EC D0 00 00  sub         rsp,0D0h
+  00000001801F5F9D: 80 3D 44 AD 72 00  cmp         byte ptr [0000000180920CE8h],0
+  00000001801F5FA4: 4C 8B C2           mov         r8,rdx
+  00000001801F5FA7: 48 8B F1           mov         rsi,rcx
+  00000001801F5FAA: 0F 84 1E 08 00 00  je          00000001801F67CE
+  00000001801F5FB0: 80 3D 76 E1 AC 00  cmp         byte ptr [0000000180CC412Dh],0
+  00000001801F5FB7: 74 0D              je          00000001801F5FC6
+  00000001801F5FB9: 80 3D 1A 9D 7F 00  cmp         byte ptr [00000001809EFCDAh],0
+  00000001801F5FC0: 0F 85 08 08 00 00  jne         00000001801F67CE
+  00000001801F5FC6: F3 0F 10 82 C8 00  movss       xmm0,dword ptr [rdx+00000000000000C8h]
+  00000001801F5FCE: 0F 29 B4 24 90 00  movaps      xmmword ptr [rsp+0000000000000090h],xmm6
+  00000001801F5FD6: F3 0F 10 35 16 6D  movss       xmm6,dword ptr [00000001808ACCF4h]
+  00000001801F5FDE: 0F 29 BC 24 80 00  movaps      xmmword ptr [rsp+0000000000000080h],xmm7
+  00000001801F5FE6: 0F 57 FF           xorps       xmm7,xmm7
+  00000001801F5FE9: 0F 2E C7           ucomiss     xmm0,xmm7
+  00000001801F5FEC: 7A 02              jp          00000001801F5FF0
+  00000001801F5FEE: 74 2B              je          00000001801F601B
+  00000001801F5FF0: F3 0F 59 05 18 67  mulss       xmm0,dword ptr [00000001808AC710h]
+  00000001801F5FF8: F3 0F 58 05 4C 63  addss       xmm0,dword ptr [00000001808AC34Ch]
+  00000001801F6000: 0F 2F 05 A1 6E 6B  comiss      xmm0,dword ptr [00000001808ACEA8h]
+  00000001801F6007: 76 12              jbe         00000001801F601B
+  00000001801F6009: 0F 2F F0           comiss      xmm6,xmm0
+  00000001801F600C: 76 0D              jbe         00000001801F601B
+  00000001801F600E: F3 0F 2C C0        cvttss2si   eax,xmm0
+  00000001801F6012: 83 F8 02           cmp         eax,2
+  00000001801F6015: 0F 8F A3 07 00 00  jg          00000001801F67BE
+  00000001801F601B: 4C 89 B4 24 A8 00  mov         qword ptr [rsp+00000000000000A8h],r14
+  00000001801F6023: 44 0F B6 35 8A E5  movzx       r14d,byte ptr [0000000180CC45B5h]
+  00000001801F602B: 45 84 F6           test        r14b,r14b
+  00000001801F602E: 75 0D              jne         00000001801F603D
+  00000001801F6030: 44 38 35 61 DF AC  cmp         byte ptr [0000000180CC3F98h],r14b
+  00000001801F6037: 0F 85 79 07 00 00  jne         00000001801F67B6
+  00000001801F603D: 48 8B 51 40        mov         rdx,qword ptr [rcx+40h]
+  00000001801F6041: 48 89 9C 24 E0 00  mov         qword ptr [rsp+00000000000000E0h],rbx
+  00000001801F6049: 48 89 AC 24 C8 00  mov         qword ptr [rsp+00000000000000C8h],rbp
+  00000001801F6051: 48 BD 39 8E E3 38  mov         rbp,8E38E38E38E38E39h
+  00000001801F605B: 48 89 BC 24 C0 00  mov         qword ptr [rsp+00000000000000C0h],rdi
+  00000001801F6063: 48 8B 79 38        mov         rdi,qword ptr [rcx+38h]
+  00000001801F6067: 48 8B CA           mov         rcx,rdx
+  00000001801F606A: 48 2B CF           sub         rcx,rdi
+  00000001801F606D: 4C 89 A4 24 B8 00  mov         qword ptr [rsp+00000000000000B8h],r12
+  00000001801F6075: 48 C1 F9 03        sar         rcx,3
+  00000001801F6079: 48 0F AF CD        imul        rcx,rbp
+  00000001801F607D: 4C 89 AC 24 B0 00  mov         qword ptr [rsp+00000000000000B0h],r13
+  00000001801F6085: 48 89 8C 24 F0 00  mov         qword ptr [rsp+00000000000000F0h],rcx
+  00000001801F608D: 4C 89 BC 24 A0 00  mov         qword ptr [rsp+00000000000000A0h],r15
+  00000001801F6095: 48 3B FA           cmp         rdi,rdx
+  00000001801F6098: 0F 84 8C 00 00 00  je          00000001801F612A
+  00000001801F609E: 66 90              nop
+  00000001801F60A0: F6 47 08 02        test        byte ptr [rdi+8],2
+  00000001801F60A4: 75 09              jne         00000001801F60AF
+  00000001801F60A6: 48 83 C7 48        add         rdi,48h
+  00000001801F60AA: 48 3B FA           cmp         rdi,rdx
+  00000001801F60AD: 75 F1              jne         00000001801F60A0
+  00000001801F60AF: 48 3B FA           cmp         rdi,rdx
+  00000001801F60B2: 74 76              je          00000001801F612A
+  00000001801F60B4: 48 8D 47 48        lea         rax,[rdi+48h]
+  00000001801F60B8: 48 3B C2           cmp         rax,rdx
+  00000001801F60BB: 74 43              je          00000001801F6100
+  00000001801F60BD: 0F 1F 00           nop         dword ptr [rax]
+  00000001801F60C0: F6 40 08 02        test        byte ptr [rax+8],2
+  00000001801F60C4: 75 2C              jne         00000001801F60F2
+  00000001801F60C6: 0F 10 00           movups      xmm0,xmmword ptr [rax]
+  00000001801F60C9: 0F 11 07           movups      xmmword ptr [rdi],xmm0
+  00000001801F60CC: 0F 10 48 10        movups      xmm1,xmmword ptr [rax+10h]
+  00000001801F60D0: 0F 11 4F 10        movups      xmmword ptr [rdi+10h],xmm1
+  00000001801F60D4: 0F 10 40 20        movups      xmm0,xmmword ptr [rax+20h]
+  00000001801F60D8: 0F 11 47 20        movups      xmmword ptr [rdi+20h],xmm0
+  00000001801F60DC: 0F 10 48 30        movups      xmm1,xmmword ptr [rax+30h]
+  00000001801F60E0: 0F 11 4F 30        movups      xmmword ptr [rdi+30h],xmm1
+  00000001801F60E4: F2 0F 10 40 40     movsd       xmm0,mmword ptr [rax+40h]
+  00000001801F60E9: F2 0F 11 47 40     movsd       mmword ptr [rdi+40h],xmm0
+  00000001801F60EE: 48 83 C7 48        add         rdi,48h
+  00000001801F60F2: 48 83 C0 48        add         rax,48h
+  00000001801F60F6: 48 3B C2           cmp         rax,rdx
+  00000001801F60F9: 75 C5              jne         00000001801F60C0
+  00000001801F60FB: 48 3B FA           cmp         rdi,rdx
+  00000001801F60FE: 74 2A              je          00000001801F612A
+  00000001801F6100: 48 8B 5E 40        mov         rbx,qword ptr [rsi+40h]
+  00000001801F6104: 48 8B CF           mov         rcx,rdi
+  00000001801F6107: 48 2B DA           sub         rbx,rdx
+  00000001801F610A: 4C 8B C3           mov         r8,rbx
+  00000001801F610D: E8 1E A4 34 00     call        0000000180540530
+  00000001801F6112: 48 8B 8C 24 F0 00  mov         rcx,qword ptr [rsp+00000000000000F0h]
+  00000001801F611A: 48 8D 04 3B        lea         rax,[rbx+rdi]
+  00000001801F611E: 4C 8B 84 24 E8 00  mov         r8,qword ptr [rsp+00000000000000E8h]
+  00000001801F6126: 48 89 46 40        mov         qword ptr [rsi+40h],rax
+  00000001801F612A: F3 41 0F 10 40 0C  movss       xmm0,dword ptr [r8+0Ch]
+  00000001801F6130: 4C 8B 7E 40        mov         r15,qword ptr [rsi+40h]
+  00000001801F6134: 48 8B 5E 38        mov         rbx,qword ptr [rsi+38h]
+  00000001801F6138: 49 8B C7           mov         rax,r15
+  00000001801F613B: F3 41 0F 10 48 10  movss       xmm1,dword ptr [r8+10h]
+  00000001801F6141: 48 2B C3           sub         rax,rbx
+  00000001801F6144: 48 8B 3D 1D 51 AF  mov         rdi,qword ptr [0000000180CEB268h]
+  00000001801F614B: 4C 8B 25 9E 4F AF  mov         r12,qword ptr [0000000180CEB0F0h]
+  00000001801F6152: 48 C1 F8 03        sar         rax,3
+  00000001801F6156: 48 0F AF C5        imul        rax,rbp
+  00000001801F615A: F3 0F 59 C0        mulss       xmm0,xmm0
+  00000001801F615E: F3 0F 59 C9        mulss       xmm1,xmm1
+  00000001801F6162: 48 8B 6E 28        mov         rbp,qword ptr [rsi+28h]
+  00000001801F6166: 2B C8              sub         ecx,eax
+  00000001801F6168: 44 0F 29 4C 24 60  movaps      xmmword ptr [rsp+60h],xmm9
+  00000001801F616E: F3 0F 58 C8        addss       xmm1,xmm0
+  00000001801F6172: 48 89 8C 24 F0 00  mov         qword ptr [rsp+00000000000000F0h],rcx
+  00000001801F617A: 4C 8B ED           mov         r13,rbp
+  00000001801F617D: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F6180: 4C 0B EF           or          r13,rdi
+  00000001801F6183: 41 83 E5 02        and         r13d,2
+  00000001801F6187: 0F 2E C1           ucomiss     xmm0,xmm1
+  00000001801F618A: 77 0B              ja          00000001801F6197
+  00000001801F618C: 45 0F 57 C9        xorps       xmm9,xmm9
+  00000001801F6190: F3 44 0F 51 C9     sqrtss      xmm9,xmm1
+  00000001801F6195: EB 1C              jmp         00000001801F61B3
+  00000001801F6197: 0F 28 C1           movaps      xmm0,xmm1
+  00000001801F619A: E8 71 4D 32 00     call        000000018051AF10
+  00000001801F619F: 48 8B 8C 24 F0 00  mov         rcx,qword ptr [rsp+00000000000000F0h]
+  00000001801F61A7: 44 0F 28 C8        movaps      xmm9,xmm0
+  00000001801F61AB: 4C 8B 84 24 E8 00  mov         r8,qword ptr [rsp+00000000000000E8h]
+  00000001801F61B3: 41 F6 40 18 01     test        byte ptr [r8+18h],1
+  00000001801F61B8: 0F 84 FD 01 00 00  je          00000001801F63BB
+  00000001801F61BE: 80 3D 67 DF AC 00  cmp         byte ptr [0000000180CC412Ch],0
+  00000001801F61C5: 75 55              jne         00000001801F621C
+  00000001801F61C7: 48 83 E5 FD        and         rbp,0FFFFFFFFFFFFFFFDh
+  00000001801F61CB: 48 83 E7 FD        and         rdi,0FFFFFFFFFFFFFFFDh
+  00000001801F61CF: 48 89 6E 28        mov         qword ptr [rsi+28h],rbp
+  00000001801F61D3: 48 89 3D 8E 50 AF  mov         qword ptr [0000000180CEB268h],rdi
+  00000001801F61DA: 4D 85 ED           test        r13,r13
+  00000001801F61DD: 0F 84 9D 05 00 00  je          00000001801F6780
+  00000001801F61E3: 45 84 F6           test        r14b,r14b
+  00000001801F61E6: 0F 85 94 05 00 00  jne         00000001801F6780
+  00000001801F61EC: 8B 05 6E 50 AF 00  mov         eax,dword ptr [0000000180CEB260h]
+  00000001801F61F2: 3D DC 05 00 00     cmp         eax,5DCh
+  00000001801F61F7: 0F 8D 83 05 00 00  jge         00000001801F6780
+  00000001801F61FD: FF C0              inc         eax
+  00000001801F61FF: 44 8B C1           mov         r8d,ecx
+  00000001801F6202: 48 8D 0D 17 B9 50  lea         rcx,[0000000180701B20h]
+  00000001801F6209: 89 05 51 50 AF 00  mov         dword ptr [0000000180CEB260h],eax
+  00000001801F620F: 49 8B D4           mov         rdx,r12
+  00000001801F6212: E8 49 67 FF FF     call        00000001801EC960
+  00000001801F6217: E9 64 05 00 00     jmp         00000001801F6780
+  00000001801F621C: 4D 85 ED           test        r13,r13
+  00000001801F621F: 0F 84 5B 05 00 00  je          00000001801F6780
+  00000001801F6225: 48 83 CF 02        or          rdi,2
+  00000001801F6229: 48 83 E5 FD        and         rbp,0FFFFFFFFFFFFFFFDh
+  00000001801F622D: 80 3D 82 E3 AC 00  cmp         byte ptr [0000000180CC45B6h],0
+  00000001801F6234: 48 89 3D 2D 50 AF  mov         qword ptr [0000000180CEB268h],rdi
+  00000001801F623B: 48 89 6E 28        mov         qword ptr [rsi+28h],rbp
+  00000001801F623F: 0F 84 FA 00 00 00  je          00000001801F633F
+  00000001801F6245: E8 36 D6 07 00     call        0000000180273880
+  00000001801F624A: 48 8B 05 67 50 B0  mov         rax,qword ptr [0000000180CFB2B8h]
+  00000001801F6251: 48 85 C0           test        rax,rax
+  00000001801F6254: 74 12              je          00000001801F6268
+  00000001801F6256: F3 0F 10 0D BA 5E  movss       xmm1,dword ptr [00000001808AC118h]
+  00000001801F625E: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F6261: FF D0              call        rax
+  00000001801F6263: 0F 28 F0           movaps      xmm6,xmm0
+  00000001801F6266: EB 40              jmp         00000001801F62A8
+  00000001801F6268: 8B 05 16 D3 7F 00  mov         eax,dword ptr [00000001809F3584h]
+  00000001801F626E: 0F 57 F6           xorps       xmm6,xmm6
+  00000001801F6271: 8B C8              mov         ecx,eax
+  00000001801F6273: C1 E1 0D           shl         ecx,0Dh
+  00000001801F6276: 33 C8              xor         ecx,eax
+  00000001801F6278: 8B D1              mov         edx,ecx
+  00000001801F627A: C1 EA 11           shr         edx,11h
+  00000001801F627D: 33 D1              xor         edx,ecx
+  00000001801F627F: 8B C2              mov         eax,edx
+  00000001801F6281: C1 E0 05           shl         eax,5
+  00000001801F6284: 33 C2              xor         eax,edx
+  00000001801F6286: 89 05 F8 D2 7F 00  mov         dword ptr [00000001809F3584h],eax
+  00000001801F628C: 0F B7 C0           movzx       eax,ax
+  00000001801F628F: F3 48 0F 2A F0     cvtsi2ss    xmm6,rax
+  00000001801F6294: F3 0F 59 35 7C 5E  mulss       xmm6,dword ptr [00000001808AC118h]
+  00000001801F629C: F3 0F 5E 35 08 6A  divss       xmm6,dword ptr [00000001808ACCACh]
+  00000001801F62A4: F3 0F 58 F7        addss       xmm6,xmm7
+  00000001801F62A8: F3 0F 10 05 18 6A  movss       xmm0,dword ptr [00000001808ACCC8h]
+  00000001801F62B0: 41 B1 01           mov         r9b,1
+  00000001801F62B3: F3 0F 58 F0        addss       xmm6,xmm0
+  00000001801F62B7: 41 B8 02 00 00 00  mov         r8d,2
+  00000001801F62BD: 48 8B CE           mov         rcx,rsi
+  00000001801F62C0: F3 0F 5C F0        subss       xmm6,xmm0
+  00000001801F62C4: 0F 28 CE           movaps      xmm1,xmm6
+  00000001801F62C7: E8 D4 D2 FF FF     call        00000001801F35A0
+  00000001801F62CC: 45 33 C9           xor         r9d,r9d
+  00000001801F62CF: 41 B8 02 00 00 00  mov         r8d,2
+  00000001801F62D5: 0F 28 CE           movaps      xmm1,xmm6
+  00000001801F62D8: 48 8B CE           mov         rcx,rsi
+  00000001801F62DB: E8 C0 D2 FF FF     call        00000001801F35A0
+  00000001801F62E0: 80 3D CE E2 AC 00  cmp         byte ptr [0000000180CC45B5h],0
+  00000001801F62E7: 0F 85 93 04 00 00  jne         00000001801F6780
+  00000001801F62ED: 8B 05 6D 4F AF 00  mov         eax,dword ptr [0000000180CEB260h]
+  00000001801F62F3: 3D DC 05 00 00     cmp         eax,5DCh
+  00000001801F62F8: 0F 8D 82 04 00 00  jge         00000001801F6780
+  00000001801F62FE: 48 8B 8C 24 F0 00  mov         rcx,qword ptr [rsp+00000000000000F0h]
+  00000001801F6306: 0F 57 DB           xorps       xmm3,xmm3
+  00000001801F6309: 0F 57 D2           xorps       xmm2,xmm2
+  00000001801F630C: 89 4C 24 20        mov         dword ptr [rsp+20h],ecx
+  00000001801F6310: F3 41 0F 5A D9     cvtss2sd    xmm3,xmm9
+  00000001801F6315: FF C0              inc         eax
+  00000001801F6317: 49 8B D4           mov         rdx,r12
+  00000001801F631A: 48 8D 0D 8F B7 50  lea         rcx,[0000000180701AB0h]
+  00000001801F6321: 89 05 39 4F AF 00  mov         dword ptr [0000000180CEB260h],eax
+  00000001801F6327: F3 0F 5A D6        cvtss2sd    xmm2,xmm6
+  00000001801F632B: 66 49 0F 7E D9     movq        r9,xmm3
+  00000001801F6330: 66 49 0F 7E D0     movq        r8,xmm2
+  00000001801F6335: E8 26 66 FF FF     call        00000001801EC960
+  00000001801F633A: E9 41 04 00 00     jmp         00000001801F6780
+  00000001801F633F: 49 3B DF           cmp         rbx,r15
+  00000001801F6342: 74 10              je          00000001801F6354
+  00000001801F6344: 48 83 7B 08 02     cmp         qword ptr [rbx+8],2
+  00000001801F6349: 74 25              je          00000001801F6370
+  00000001801F634B: 48 83 C3 48        add         rbx,48h
+  00000001801F634F: 49 3B DF           cmp         rbx,r15
+  00000001801F6352: 75 F0              jne         00000001801F6344
+  00000001801F6354: 41 B1 01           mov         r9b,1
+  00000001801F6357: 41 B8 02 00 00 00  mov         r8d,2
+  00000001801F635D: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F6360: 48 8B CE           mov         rcx,rsi
+  00000001801F6363: E8 38 D2 FF FF     call        00000001801F35A0
+  00000001801F6368: 44 0F B6 35 45 E2  movzx       r14d,byte ptr [0000000180CC45B5h]
+  00000001801F6370: 45 84 F6           test        r14b,r14b
+  00000001801F6373: 0F 85 07 04 00 00  jne         00000001801F6780
+  00000001801F6379: 8B 05 E1 4E AF 00  mov         eax,dword ptr [0000000180CEB260h]
+  00000001801F637F: 3D DC 05 00 00     cmp         eax,5DCh
+  00000001801F6384: 0F 8D F6 03 00 00  jge         00000001801F6780
+  00000001801F638A: 4C 8B 8C 24 F0 00  mov         r9,qword ptr [rsp+00000000000000F0h]
+  00000001801F6392: 48 8D 0D F7 B8 50  lea         rcx,[0000000180701C90h]
+  00000001801F6399: 0F 57 D2           xorps       xmm2,xmm2
+  00000001801F639C: FF C0              inc         eax
+  00000001801F639E: F3 41 0F 5A D1     cvtss2sd    xmm2,xmm9
+  00000001801F63A3: 49 8B D4           mov         rdx,r12
+  00000001801F63A6: 89 05 B4 4E AF 00  mov         dword ptr [0000000180CEB260h],eax
+  00000001801F63AC: 66 49 0F 7E D0     movq        r8,xmm2
+  00000001801F63B1: E8 AA 65 FF FF     call        00000001801EC960
+  00000001801F63B6: E9 C5 03 00 00     jmp         00000001801F6780
+  00000001801F63BB: 4D 85 ED           test        r13,r13
+  00000001801F63BE: 0F 84 BC 03 00 00  je          00000001801F6780
+  00000001801F63C4: 48 83 E5 FD        and         rbp,0FFFFFFFFFFFFFFFDh
+  00000001801F63C8: 48 83 E7 FD        and         rdi,0FFFFFFFFFFFFFFFDh
+  00000001801F63CC: 80 3D 5A DD AC 00  cmp         byte ptr [0000000180CC412Dh],0
+  00000001801F63D3: 48 89 6E 28        mov         qword ptr [rsi+28h],rbp
+  00000001801F63D7: 48 89 3D 8A 4E AF  mov         qword ptr [0000000180CEB268h],rdi
+  00000001801F63DE: 75 36              jne         00000001801F6416
+  00000001801F63E0: 45 84 F6           test        r14b,r14b
+  00000001801F63E3: 0F 85 97 03 00 00  jne         00000001801F6780
+  00000001801F63E9: 8B 05 71 4E AF 00  mov         eax,dword ptr [0000000180CEB260h]
+  00000001801F63EF: 3D DC 05 00 00     cmp         eax,5DCh
+  00000001801F63F4: 0F 8D 86 03 00 00  jge         00000001801F6780
+  00000001801F63FA: FF C0              inc         eax
+  00000001801F63FC: 48 8D 0D 4D B8 50  lea         rcx,[0000000180701C50h]
+  00000001801F6403: 49 8B D4           mov         rdx,r12
+  00000001801F6406: 89 05 54 4E AF 00  mov         dword ptr [0000000180CEB260h],eax
+  00000001801F640C: E8 4F 65 FF FF     call        00000001801EC960
+  00000001801F6411: E9 6A 03 00 00     jmp         00000001801F6780
+  00000001801F6416: 80 3D BF 98 7F 00  cmp         byte ptr [00000001809EFCDCh],0
+  00000001801F641D: 74 36              je          00000001801F6455
+  00000001801F641F: 45 84 F6           test        r14b,r14b
+  00000001801F6422: 0F 85 58 03 00 00  jne         00000001801F6780
+  00000001801F6428: 8B 05 32 4E AF 00  mov         eax,dword ptr [0000000180CEB260h]
+  00000001801F642E: 3D DC 05 00 00     cmp         eax,5DCh
+  00000001801F6433: 0F 8D 47 03 00 00  jge         00000001801F6780
+  00000001801F6439: FF C0              inc         eax
+  00000001801F643B: 48 8D 0D BE B7 50  lea         rcx,[0000000180701C00h]
+  00000001801F6442: 49 8B D4           mov         rdx,r12
+  00000001801F6445: 89 05 15 4E AF 00  mov         dword ptr [0000000180CEB260h],eax
+  00000001801F644B: E8 10 65 FF FF     call        00000001801EC960
+  00000001801F6450: E9 2B 03 00 00     jmp         00000001801F6780
+  00000001801F6455: 44 0F 29 44 24 70  movaps      xmmword ptr [rsp+70h],xmm8
+  00000001801F645B: F3 44 0F 10 05 7C  movss       xmm8,dword ptr [00000001809EFCE0h]
+  00000001801F6464: 44 0F 2F 05 A0 5B  comiss      xmm8,dword ptr [00000001808AC00Ch]
+  00000001801F646C: 72 3F              jb          00000001801F64AD
+  00000001801F646E: 45 84 F6           test        r14b,r14b
+  00000001801F6471: 0F 85 03 03 00 00  jne         00000001801F677A
+  00000001801F6477: 8B 05 E3 4D AF 00  mov         eax,dword ptr [0000000180CEB260h]
+  00000001801F647D: 3D DC 05 00 00     cmp         eax,5DCh
+  00000001801F6482: 0F 8D F2 02 00 00  jge         00000001801F677A
+  00000001801F6488: 41 0F 5A D0        cvtps2pd    xmm2,xmm8
+  00000001801F648C: FF C0              inc         eax
+  00000001801F648E: 48 8D 0D 0B B7 50  lea         rcx,[0000000180701BA0h]
+  00000001801F6495: 49 8B D4           mov         rdx,r12
+  00000001801F6498: 89 05 C2 4D AF 00  mov         dword ptr [0000000180CEB260h],eax
+  00000001801F649E: 66 49 0F 7E D0     movq        r8,xmm2
+  00000001801F64A3: E8 B8 64 FF FF     call        00000001801EC960
+  00000001801F64A8: E9 CD 02 00 00     jmp         00000001801F677A
+  00000001801F64AD: 41 B1 01           mov         r9b,1
+  00000001801F64B0: 41 B8 02 00 00 00  mov         r8d,2
+  00000001801F64B6: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F64B9: 48 8B CE           mov         rcx,rsi
+  00000001801F64BC: E8 DF D0 FF FF     call        00000001801F35A0
+  00000001801F64C1: F3 0F 10 05 77 5B  movss       xmm0,dword ptr [00000001808AC040h]
+  00000001801F64C9: 48 8B 3D 98 4D AF  mov         rdi,qword ptr [0000000180CEB268h]
+  00000001801F64D0: F3 41 0F 5E C0     divss       xmm0,xmm8
+  00000001801F64D5: 48 83 CF 02        or          rdi,2
+  00000001801F64D9: 48 89 3D 88 4D AF  mov         qword ptr [0000000180CEB268h],rdi
+  00000001801F64E0: E8 8B 8A 34 00     call        000000018053EF70
+  00000001801F64E5: 0F 2F 05 BC 69 6B  comiss      xmm0,dword ptr [00000001808ACEA8h]
+  00000001801F64EC: 0F 86 E3 01 00 00  jbe         00000001801F66D5
+  00000001801F64F2: 0F 2F F0           comiss      xmm6,xmm0
+  00000001801F64F5: 0F 86 DA 01 00 00  jbe         00000001801F66D5
+  00000001801F64FB: 48 8B 46 40        mov         rax,qword ptr [rsi+40h]
+  00000001801F64FF: 48 B9 39 8E E3 38  mov         rcx,8E38E38E38E38E39h
+  00000001801F6509: 48 2B 46 38        sub         rax,qword ptr [rsi+38h]
+  00000001801F650D: 48 C1 F8 03        sar         rax,3
+  00000001801F6511: F3 0F 2C D8        cvttss2si   ebx,xmm0
+  00000001801F6515: 48 89 3D 54 4D AF  mov         qword ptr [0000000180CEB270h],rdi
+  00000001801F651C: 33 FF              xor         edi,edi
+  00000001801F651E: 48 0F AF C1        imul        rax,rcx
+  00000001801F6522: 66 0F 6E FB        movd        xmm7,ebx
+  00000001801F6526: 0F 5B FF           cvtdq2ps    xmm7,xmm7
+  00000001801F6529: 8B EB              mov         ebp,ebx
+  00000001801F652B: 48 FF C8           dec         rax
+  00000001801F652E: 85 DB              test        ebx,ebx
+  00000001801F6530: 0F 8E B4 01 00 00  jle         00000001801F66EA
+  00000001801F6536: F3 0F 10 35 8A 67  movss       xmm6,dword ptr [00000001808ACCC8h]
+  00000001801F653E: 4C 8D 34 C0        lea         r14,[rax+rax*8]
+  00000001801F6542: 48 8B 46 38        mov         rax,qword ptr [rsi+38h]
+  00000001801F6546: FF CD              dec         ebp
+  00000001801F6548: BA 35 00 00 00     mov         edx,35h
+  00000001801F654D: 48 8B CE           mov         rcx,rsi
+  00000001801F6550: 66 0F 6E C5        movd        xmm0,ebp
+  00000001801F6554: 0F 5B C0           cvtdq2ps    xmm0,xmm0
+  00000001801F6557: F3 0F 5E C7        divss       xmm0,xmm7
+  00000001801F655B: F3 0F 58 C6        addss       xmm0,xmm6
+  00000001801F655F: F3 0F 5C C6        subss       xmm0,xmm6
+  00000001801F6563: F3 42 0F 11 04 F0  movss       dword ptr [rax+r14*8],xmm0
+  00000001801F6569: E8 42 D6 FF FF     call        00000001801F3BB0
+  00000001801F656E: 84 C0              test        al,al
+  00000001801F6570: 0F 84 56 01 00 00  je          00000001801F66CC
+  00000001801F6576: 80 3D E0 9E 7F 00  cmp         byte ptr [00000001809F045Dh],1
+  00000001801F657D: 75 09              jne         00000001801F6588
+  00000001801F657F: 80 3D D6 9E 7F 00  cmp         byte ptr [00000001809F045Ch],1
+  00000001801F6586: 74 27              je          00000001801F65AF
+  00000001801F6588: FF C7              inc         edi
+  00000001801F658A: 80 3D C7 9E 7F 00  cmp         byte ptr [00000001809F0458h],0
+  00000001801F6591: 0F 84 2C 01 00 00  je          00000001801F66C3
+  00000001801F6597: 85 ED              test        ebp,ebp
+  00000001801F6599: 7F A7              jg          00000001801F6542
+  00000001801F659B: 85 FF              test        edi,edi
+  00000001801F659D: 0F 8E 47 01 00 00  jle         00000001801F66EA
+  00000001801F65A3: 48 8D 05 6E B7 50  lea         rax,[0000000180701D18h]
+  00000001801F65AA: E9 42 01 00 00     jmp         00000001801F66F1
+  00000001801F65AF: 48 8B 46 38        mov         rax,qword ptr [rsi+38h]
+  00000001801F65B3: 0F B6 3D FC DF AC  movzx       edi,byte ptr [0000000180CC45B6h]
+  00000001801F65BA: F3 42 0F 10 34 F0  movss       xmm6,dword ptr [rax+r14*8]
+  00000001801F65C0: 40 84 FF           test        dil,dil
+  00000001801F65C3: 74 1B              je          00000001801F65E0
+  00000001801F65C5: 45 33 C9           xor         r9d,r9d
+  00000001801F65C8: 41 B8 02 00 00 00  mov         r8d,2
+  00000001801F65CE: 0F 28 CE           movaps      xmm1,xmm6
+  00000001801F65D1: 48 8B CE           mov         rcx,rsi
+  00000001801F65D4: E8 C7 CF FF FF     call        00000001801F35A0
+  00000001801F65D9: 0F B6 3D D6 DF AC  movzx       edi,byte ptr [0000000180CC45B6h]
+  00000001801F65E0: 80 3D CE DF AC 00  cmp         byte ptr [0000000180CC45B5h],0
+  00000001801F65E7: 0F 85 8D 01 00 00  jne         00000001801F677A
+  00000001801F65ED: 8B 05 6D 4C AF 00  mov         eax,dword ptr [0000000180CEB260h]
+  00000001801F65F3: 3D DC 05 00 00     cmp         eax,5DCh
+  00000001801F65F8: 0F 8D 7C 01 00 00  jge         00000001801F677A
+  00000001801F65FE: F3 0F 10 05 D6 9B  movss       xmm0,dword ptr [00000001809F01DCh]
+  00000001801F6606: FF C0              inc         eax
+  00000001801F6608: F3 0F 10 0D D0 9B  movss       xmm1,dword ptr [00000001809F01E0h]
+  00000001801F6610: F3 0F 59 C0        mulss       xmm0,xmm0
+  00000001801F6614: 89 05 46 4C AF 00  mov         dword ptr [0000000180CEB260h],eax
+  00000001801F661A: F3 0F 59 C9        mulss       xmm1,xmm1
+  00000001801F661E: F3 0F 58 C8        addss       xmm1,xmm0
+  00000001801F6622: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F6625: 0F 2E C1           ucomiss     xmm0,xmm1
+  00000001801F6628: 77 09              ja          00000001801F6633
+  00000001801F662A: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F662D: F3 0F 51 C1        sqrtss      xmm0,xmm1
+  00000001801F6631: EB 08              jmp         00000001801F663B
+  00000001801F6633: 0F 28 C1           movaps      xmm0,xmm1
+  00000001801F6636: E8 D5 48 32 00     call        000000018051AF10
+  00000001801F663B: 48 8B 8C 24 E8 00  mov         rcx,qword ptr [rsp+00000000000000E8h]
+  00000001801F6643: 48 8D 05 F9 4F 39  lea         rax,[000000018058B643h]
+  00000001801F664A: 0F 57 C9           xorps       xmm1,xmm1
+  00000001801F664D: 0F 57 D2           xorps       xmm2,xmm2
+  00000001801F6650: F3 0F 5A C8        cvtss2sd    xmm1,xmm0
+  00000001801F6654: 40 84 FF           test        dil,dil
+  00000001801F6657: 44 8B CB           mov         r9d,ebx
+  00000001801F665A: 44 8B C5           mov         r8d,ebp
+  00000001801F665D: 49 8B D4           mov         rdx,r12
+  00000001801F6660: F3 0F 10 59 14     movss       xmm3,dword ptr [rcx+14h]
+  00000001801F6665: 0F 57 E4           xorps       xmm4,xmm4
+  00000001801F6668: 0F 5A DB           cvtps2pd    xmm3,xmm3
+  00000001801F666B: 48 8D 0D 16 B8 50  lea         rcx,[0000000180701E88h]
+  00000001801F6672: 48 0F 45 C1        cmovne      rax,rcx
+  00000001801F6676: 48 8B 8C 24 F0 00  mov         rcx,qword ptr [rsp+00000000000000F0h]
+  00000001801F667E: 89 4C 24 50        mov         dword ptr [rsp+50h],ecx
+  00000001801F6682: 48 8D 0D 67 B7 50  lea         rcx,[0000000180701DF0h]
+  00000001801F6689: F2 0F 11 4C 24 48  movsd       mmword ptr [rsp+48h],xmm1
+  00000001801F668F: F3 41 0F 5A D1     cvtss2sd    xmm2,xmm9
+  00000001801F6694: F3 41 0F 5A E0     cvtss2sd    xmm4,xmm8
+  00000001801F6699: F2 0F 11 54 24 40  movsd       mmword ptr [rsp+40h],xmm2
+  00000001801F669F: F2 0F 11 5C 24 38  movsd       mmword ptr [rsp+38h],xmm3
+  00000001801F66A5: F2 0F 11 64 24 30  movsd       mmword ptr [rsp+30h],xmm4
+  00000001801F66AB: 0F 5A C6           cvtps2pd    xmm0,xmm6
+  00000001801F66AE: 48 89 44 24 28     mov         qword ptr [rsp+28h],rax
+  00000001801F66B3: F2 0F 11 44 24 20  movsd       mmword ptr [rsp+20h],xmm0
+  00000001801F66B9: E8 A2 62 FF FF     call        00000001801EC960
+  00000001801F66BE: E9 B7 00 00 00     jmp         00000001801F677A
+  00000001801F66C3: 48 8D 05 16 B6 50  lea         rax,[0000000180701CE0h]
+  00000001801F66CA: EB 25              jmp         00000001801F66F1
+  00000001801F66CC: 48 8D 05 35 B6 50  lea         rax,[0000000180701D08h]
+  00000001801F66D3: EB 1C              jmp         00000001801F66F1
+  00000001801F66D5: 48 8B 05 8C 4B AF  mov         rax,qword ptr [0000000180CEB268h]
+  00000001801F66DC: BB 00 00 00 80     mov         ebx,80000000h
+  00000001801F66E1: 48 89 05 88 4B AF  mov         qword ptr [0000000180CEB270h],rax
+  00000001801F66E8: 33 FF              xor         edi,edi
+  00000001801F66EA: 48 8D 05 5B B6 50  lea         rax,[0000000180701D4Ch]
+  00000001801F66F1: 48 83 46 40 B8     add         qword ptr [rsi+40h],0FFFFFFFFFFFFFFB8h
+  00000001801F66F6: 48 83 66 28 FD     and         qword ptr [rsi+28h],0FFFFFFFFFFFFFFFDh
+  00000001801F66FB: 48 83 25 65 4B AF  and         qword ptr [0000000180CEB268h],0FFFFFFFFFFFFFFFDh
+  00000001801F6703: 80 3D AB DE AC 00  cmp         byte ptr [0000000180CC45B5h],0
+  00000001801F670A: 75 6E              jne         00000001801F677A
+  00000001801F670C: 8B 0D 4E 4B AF 00  mov         ecx,dword ptr [0000000180CEB260h]
+  00000001801F6712: 81 F9 DC 05 00 00  cmp         ecx,5DCh
+  00000001801F6718: 7D 60              jge         00000001801F677A
+  00000001801F671A: FF C1              inc         ecx
+  00000001801F671C: 0F 57 C0           xorps       xmm0,xmm0
+  00000001801F671F: 89 0D 3B 4B AF 00  mov         dword ptr [0000000180CEB260h],ecx
+  00000001801F6725: 0F 57 D2           xorps       xmm2,xmm2
+  00000001801F6728: 48 8B 8C 24 E8 00  mov         rcx,qword ptr [rsp+00000000000000E8h]
+  00000001801F6730: 44 8B CB           mov         r9d,ebx
+  00000001801F6733: F3 41 0F 5A C1     cvtss2sd    xmm0,xmm9
+  00000001801F6738: 44 8B C7           mov         r8d,edi
+  00000001801F673B: 49 8B D4           mov         rdx,r12
+  00000001801F673E: F3 0F 10 49 14     movss       xmm1,dword ptr [rcx+14h]
+  00000001801F6743: 48 8B 8C 24 F0 00  mov         rcx,qword ptr [rsp+00000000000000F0h]
+  00000001801F674B: 89 4C 24 40        mov         dword ptr [rsp+40h],ecx
+  00000001801F674F: 48 8D 0D 0A B6 50  lea         rcx,[0000000180701D60h]
+  00000001801F6756: F2 0F 11 44 24 38  movsd       mmword ptr [rsp+38h],xmm0
+  00000001801F675C: 0F 5A C9           cvtps2pd    xmm1,xmm1
+  00000001801F675F: F3 41 0F 5A D0     cvtss2sd    xmm2,xmm8
+  00000001801F6764: F2 0F 11 4C 24 30  movsd       mmword ptr [rsp+30h],xmm1
+  00000001801F676A: F2 0F 11 54 24 28  movsd       mmword ptr [rsp+28h],xmm2
+  00000001801F6770: 48 89 44 24 20     mov         qword ptr [rsp+20h],rax
+  00000001801F6775: E8 E6 61 FF FF     call        00000001801EC960
+  00000001801F677A: 44 0F 28 44 24 70  movaps      xmm8,xmmword ptr [rsp+70h]
+  00000001801F6780: 44 0F 28 4C 24 60  movaps      xmm9,xmmword ptr [rsp+60h]
+  00000001801F6786: 48 8B AC 24 C8 00  mov         rbp,qword ptr [rsp+00000000000000C8h]
+  00000001801F678E: 4C 8B BC 24 A0 00  mov         r15,qword ptr [rsp+00000000000000A0h]
+  00000001801F6796: 48 8B BC 24 C0 00  mov         rdi,qword ptr [rsp+00000000000000C0h]
+  00000001801F679E: 4C 8B AC 24 B0 00  mov         r13,qword ptr [rsp+00000000000000B0h]
+  00000001801F67A6: 4C 8B A4 24 B8 00  mov         r12,qword ptr [rsp+00000000000000B8h]
+  00000001801F67AE: 48 8B 9C 24 E0 00  mov         rbx,qword ptr [rsp+00000000000000E0h]
+  00000001801F67B6: 4C

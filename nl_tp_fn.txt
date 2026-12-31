@@ -1,0 +1,168 @@
+
+Dump of file C:\Users\Lenovo\Downloads\neverlose.dll
+
+File Type: DLL
+
+  00000001801CD060: 48 8B C4           mov         rax,rsp
+  00000001801CD063: 53                 push        rbx
+  00000001801CD064: 55                 push        rbp
+  00000001801CD065: 56                 push        rsi
+  00000001801CD066: 57                 push        rdi
+  00000001801CD067: 48 81 EC B8 00 00  sub         rsp,0B8h
+                    00
+  00000001801CD06E: 0F 29 70 C8        movaps      xmmword ptr [rax-38h],xmm6
+  00000001801CD072: 0F 29 78 B8        movaps      xmmword ptr [rax-48h],xmm7
+  00000001801CD076: 44 0F 29 40 A8     movaps      xmmword ptr [rax-58h],xmm8
+  00000001801CD07B: 44 0F 29 48 98     movaps      xmmword ptr [rax-68h],xmm9
+  00000001801CD080: 48 8B D9           mov         rbx,rcx
+  00000001801CD083: F0 FF 05 16 4A B0  lock inc    dword ptr [0000000180CD1AA0h]
+                    00
+  00000001801CD08A: 80 3D 29 45 AD 00  cmp         byte ptr [0000000180CA15BAh],0
+                    00
+  00000001801CD091: 74 13              je          00000001801CD0A6
+  00000001801CD093: E8 B8 72 E7 FF     call        0000000180044350
+  00000001801CD098: 84 C0              test        al,al
+  00000001801CD09A: 74 0A              je          00000001801CD0A6
+  00000001801CD09C: E8 8F B5 E7 FF     call        0000000180048630
+  00000001801CD0A1: E8 DA C1 E7 FF     call        0000000180049280
+  00000001801CD0A6: 48 8D 4B 10        lea         rcx,[rbx+10h]
+  00000001801CD0AA: 33 C0              xor         eax,eax
+  00000001801CD0AC: 48 85 DB           test        rbx,rbx
+  00000001801CD0AF: 48 0F 44 C8        cmove       rcx,rax
+  00000001801CD0B3: 48 87 0D 9E B6 F3  xchg        rcx,qword ptr [0000000181108758h]
+                    00
+  00000001801CD0BA: 48 8B CB           mov         rcx,rbx
+  00000001801CD0BD: FF 15 2D 4B B0 00  call        qword ptr [0000000180CD1BF0h]
+  00000001801CD0C3: 48 8B E8           mov         rbp,rax
+  00000001801CD0C6: E8 E5 DE EB FF     call        000000018008AFB0
+  00000001801CD0CB: 0F B6 0D 1D 42 AD  movzx       ecx,byte ptr [0000000180CA12EFh]
+                    00
+  00000001801CD0D2: 84 C9              test        cl,cl
+  00000001801CD0D4: 0F 84 5E 01 00 00  je          00000001801CD238
+  00000001801CD0DA: FF 15 A8 E0 39 00  call        qword ptr [000000018056B188h]
+  00000001801CD0E0: 48 8B C8           mov         rcx,rax
+  00000001801CD0E3: 48 2B 0D A6 28 B0  sub         rcx,qword ptr [0000000180CCF990h]
+                    00
+  00000001801CD0EA: 48 81 F9 E8 03 00  cmp         rcx,3E8h
+                    00
+  00000001801CD0F1: 0F 82 41 01 00 00  jb          00000001801CD238
+  00000001801CD0F7: 48 89 05 92 28 B0  mov         qword ptr [0000000180CCF990h],rax
+                    00
+  00000001801CD0FE: 48 8B 0D 0B 27 B0  mov         rcx,qword ptr [0000000180CCF810h]
+                    00
+  00000001801CD105: 48 85 C9           test        rcx,rcx
+  00000001801CD108: 0F 84 25 01 00 00  je          00000001801CD233
+  00000001801CD10E: E8 8D 22 E4 FF     call        000000018000F3A0
+  00000001801CD113: 48 8B F8           mov         rdi,rax
+  00000001801CD116: E8 45 81 E7 FF     call        0000000180045260
+  00000001801CD11B: 48 85 FF           test        rdi,rdi
+  00000001801CD11E: 0F 84 14 01 00 00  je          00000001801CD238
+  00000001801CD124: 48 85 C0           test        rax,rax
+  00000001801CD127: 0F 84 0B 01 00 00  je          00000001801CD238
+  00000001801CD12D: 48 8B 0D BC 26 B0  mov         rcx,qword ptr [0000000180CCF7F0h]
+                    00
+  00000001801CD134: 48 85 C9           test        rcx,rcx
+  00000001801CD137: 74 13              je          00000001801CD14C
+  00000001801CD139: 48 8B D0           mov         rdx,rax
+  00000001801CD13C: E8 7F 6F E7 FF     call        00000001800440C0
+  00000001801CD141: 84 C0              test        al,al
+  00000001801CD143: 74 07              je          00000001801CD14C
+  00000001801CD145: BE 01 00 00 00     mov         esi,1
+  00000001801CD14A: EB 02              jmp         00000001801CD14E
+  00000001801CD14C: 33 F6              xor         esi,esi
+  00000001801CD14E: E8 8D A3 E7 FF     call        00000001800474E0
+  00000001801CD153: 45 0F 57 C9        xorps       xmm9,xmm9
+  00000001801CD157: F3 44 0F 5A C8     cvtss2sd    xmm9,xmm0
+  00000001801CD15C: 8B 0D 66 4E 79 00  mov         ecx,dword ptr [0000000180961FC8h]
+  00000001801CD162: 48 03 CF           add         rcx,rdi
+  00000001801CD165: E8 96 40 E4 FF     call        0000000180011200
+  00000001801CD16A: 8B D8              mov         ebx,eax
+  00000001801CD16C: 8B 0D 52 4E 79 00  mov         ecx,dword ptr [0000000180961FC4h]
+  00000001801CD172: 48 03 CF           add         rcx,rdi
+  00000001801CD175: E8 56 22 E4 FF     call        000000018000F3D0
+  00000001801CD17A: 45 0F 57 C0        xorps       xmm8,xmm8
+  00000001801CD17E: F3 44 0F 5A C0     cvtss2sd    xmm8,xmm0
+  00000001801CD183: 8B 0D 37 4E 79 00  mov         ecx,dword ptr [0000000180961FC0h]
+  00000001801CD189: 48 03 CF           add         rcx,rdi
+  00000001801CD18C: E8 3F 22 E4 FF     call        000000018000F3D0
+  00000001801CD191: 0F 57 FF           xorps       xmm7,xmm7
+  00000001801CD194: F3 0F 5A F8        cvtss2sd    xmm7,xmm0
+  00000001801CD198: 8B 0D 1E 4E 79 00  mov         ecx,dword ptr [0000000180961FBCh]
+  00000001801CD19E: 48 03 CF           add         rcx,rdi
+  00000001801CD1A1: E8 2A 22 E4 FF     call        000000018000F3D0
+  00000001801CD1A6: 0F 57 F6           xorps       xmm6,xmm6
+  00000001801CD1A9: F3 0F 5A F0        cvtss2sd    xmm6,xmm0
+  00000001801CD1AD: 8B 0D 05 4E 79 00  mov         ecx,dword ptr [0000000180961FB8h]
+  00000001801CD1B3: 48 03 CF           add         rcx,rdi
+  00000001801CD1B6: E8 65 40 E4 FF     call        0000000180011220
+  00000001801CD1BB: 0F B6 C8           movzx       ecx,al
+  00000001801CD1BE: 33 D2              xor         edx,edx
+  00000001801CD1C0: 38 15 24 41 AD 00  cmp         byte ptr [0000000180CA12EAh],dl
+  00000001801CD1C6: 0F 95 C2           setne       dl
+  00000001801CD1C9: F3 0F 10 1D AF 5A  movss       xmm3,dword ptr [0000000180962C80h]
+                    79 00
+  00000001801CD1D1: 0F 5A DB           cvtps2pd    xmm3,xmm3
+  00000001801CD1D4: 8B 05 AA 5A 79 00  mov         eax,dword ptr [0000000180962C84h]
+  00000001801CD1DA: 66 0F 6E C0        movd        xmm0,eax
+  00000001801CD1DE: 0F 5A D0           cvtps2pd    xmm2,xmm0
+  00000001801CD1E1: F3 0F 10 0D 4F 26  movss       xmm1,dword ptr [0000000180CCF838h]
+                    B0 00
+  00000001801CD1E9: 0F 5A C9           cvtps2pd    xmm1,xmm1
+  00000001801CD1EC: 89 74 24 58        mov         dword ptr [rsp+58h],esi
+  00000001801CD1F0: F2 44 0F 11 4C 24  movsd       mmword ptr [rsp+50h],xmm9
+                    50
+  00000001801CD1F7: 89 5C 24 48        mov         dword ptr [rsp+48h],ebx
+  00000001801CD1FB: F2 44 0F 11 44 24  movsd       mmword ptr [rsp+40h],xmm8
+                    40
+  00000001801CD202: F2 0F 11 7C 24 38  movsd       mmword ptr [rsp+38h],xmm7
+  00000001801CD208: F2 0F 11 74 24 30  movsd       mmword ptr [rsp+30h],xmm6
+  00000001801CD20E: 89 4C 24 28        mov         dword ptr [rsp+28h],ecx
+  00000001801CD212: 89 54 24 20        mov         dword ptr [rsp+20h],edx
+  00000001801CD216: 66 49 0F 7E D9     movq        r9,xmm3
+  00000001801CD21B: 66 49 0F 7E D0     movq        r8,xmm2
+  00000001801CD220: 66 48 0F 7E CA     movq        rdx,xmm1
+  00000001801CD225: 48 8D 0D A4 21 51  lea         rcx,[00000001806DF3D0h]
+                    00
+  00000001801CD22C: E8 2F 53 0E 00     call        00000001802B2560
+  00000001801CD231: EB 05              jmp         00000001801CD238
+  00000001801CD233: E8 28 80 E7 FF     call        0000000180045260
+  00000001801CD238: 48 8B 8C 24 D8 00  mov         rcx,qword ptr [rsp+00000000000000D8h]
+                    00 00
+  00000001801CD240: F0 FF 05 6D 69 AD  lock inc    dword ptr [0000000180CA3BB4h]
+                    00
+  00000001801CD247: 0F B6 05 91 3A AD  movzx       eax,byte ptr [0000000180CA0CDFh]
+                    00
+  00000001801CD24E: 84 C0              test        al,al
+  00000001801CD250: 75 1E              jne         00000001801CD270
+  00000001801CD252: 38 05 18 68 AD 00  cmp         byte ptr [0000000180CA3A70h],al
+  00000001801CD258: 74 16              je          00000001801CD270
+  00000001801CD25A: 48 85 C9           test        rcx,rcx
+  00000001801CD25D: 74 11              je          00000001801CD270
+  00000001801CD25F: 48 3B 0D CA 4E 79  cmp         rcx,qword ptr [0000000180962130h]
+                    00
+  00000001801CD266: 75 08              jne         00000001801CD270
+  00000001801CD268: B1 01              mov         cl,1
+  00000001801CD26A: E8 21 57 E4 FF     call        0000000180012990
+  00000001801CD26F: 90                 nop
+  00000001801CD270: F0 FF 0D 3D 69 AD  lock dec    dword ptr [0000000180CA3BB4h]
+                    00
+  00000001801CD277: F0 FF 0D 22 48 B0  lock dec    dword ptr [0000000180CD1AA0h]
+                    00
+  00000001801CD27E: 48 8B C5           mov         rax,rbp
+  00000001801CD281: 4C 8D 9C 24 B8 00  lea         r11,[rsp+00000000000000B8h]
+                    00 00
+  00000001801CD289: 41 0F 28 73 E8     movaps      xmm6,xmmword ptr [r11-18h]
+  00000001801CD28E: 41 0F 28 7B D8     movaps      xmm7,xmmword ptr [r11-28h]
+  00000001801CD293: 45 0F 28 43 C8     movaps      xmm8,xmmword ptr [r11-38h]
+  00000001801CD298: 45 0F 28 4B B8     movaps      xmm9,xmmword ptr [r11-48h]
+  00000001801CD29D: 49 8B E3           mov         rsp,r11
+  00000001801CD2A0: 5F                 pop         rdi
+  00000001801CD2A1: 5E                 pop         rsi
+  00000001801CD2A2: 5D                 pop         rbp
+  00000001801CD2A3: 5B                 pop         rbx
+  00000001801CD2A4: C3                 ret
+  00000001801CD2A5: CC                 int         3
+
+  Summary
+
+      56A000 .text

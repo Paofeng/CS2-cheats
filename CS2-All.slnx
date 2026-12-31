@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="external\ConsoleApplication1.vcxproj" Id="a65d8423-e959-4990-87c9-27f6c0e5b38b" />
+  <Project Path="dll\dll-single.vcxproj" Id="bd5c64bd-311c-4450-9de4-388964064f36" />
+  <Project Path="injector\injection.vcxproj" Id="bb252b46-9d7e-4d2c-bcf4-66b10a82c894" />
+</Solution>
