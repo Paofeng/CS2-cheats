@@ -5,6 +5,10 @@ CS2 的自用辅助工具：**外部程序**（ESP 覆盖层 + 控制面板 + �
 > 仅限本地/离线研究与自用；线上使用有风险，后果自负。
 > 逆向结论与偏移笔记见 [逆向笔记-工具版.md](逆向笔记-工具版.md)。
 
+## 引用基础
+[a2x's Project]:[Cs2-dumper](https://github.com/a2x/cs2-dumper)
+~~(**（啊二叉（a2x）developer power!!!!）（！？强强？！）**)~~
+
 ## 目录结构
 
 ```
@@ -115,10 +119,10 @@ msbuild injector\injection.vcxproj         /p:Configuration=Release /p:Platform=
 - 伪 subtick 注入（改 `CBaseUserCmdPB` repeated field）—— 关闭（曾导致崩溃）
 - 不写 CCSGOInput 输入层（+0x250/+0x258）
 
-## 已知问题
+## 已知/解决问题
 
-- 注入：有一段时间 cs2 里 `LoadLibraryA` 返回句柄但模块不入模块表（DLL 没跑起来），待查
-- 第三人称：有 `tp exc A/B/C` 阶段日志，需确认哪一步抛异常
-- 可见性：BVH 可能把敌人附近的小竖直面当墙 → 频繁判「墙后」→ 选不到目标
-- bhop：落地那一 tick 摩擦 → 速度「一大一小」
-- 崩溃：历史上有 `client.dll+0x12355AF` / `client.dll+0x962A3A` 等 access violation dump（`crash*.mdmp` 不入库）
+- **✔解决** 注入：有一段时间 cs2 里 `LoadLibraryA` 返回句柄但模块不入模块表（DLL 没跑起来） 
+- **✔解决** 第三人称：有 `tp exc A/B/C` 阶段日志，需确认哪一步抛异常
+- **✔解决** 可见性：BVH 可能把敌人附近的小竖直面当墙 → 频繁判「墙后」→ 选不到目标 
+- **?待查**bhop：落地那一 tick 摩擦 → 速度「一大一小」
+- **✔解决**崩溃：历史上有 `client.dll+0x12355AF` / `client.dll+0x962A3A` 等 access violation dump（`crash*.mdmp` 不入库）
