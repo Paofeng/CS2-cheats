@@ -6,7 +6,7 @@ CS2 的自用辅助工具：**外部程序**（ESP 覆盖层 + 控制面板 + �
 > 逆向结论与偏移笔记见 [逆向笔记-工具版.md](逆向笔记-工具版.md)。
 
 ## 引用基础
-[a2x's Project]:[Cs2-dumper](https://github.com/a2x/cs2-dumper)
+[a2x's Project]:[Cs2-dumper]https://github.com/a2x/cs2-dumper
 ~~(**（啊二叉（a2x）developer power!!!!）（！？强强？！）**)~~
 
 ## 目录结构
